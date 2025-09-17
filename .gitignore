@@ -121,4 +121,8 @@ lightning_logs
 *.pkl
 # *.sdf
 *.ckpt
+
+# pixi
 exclude.list
+.pixi/*
+!.pixi/config.toml
